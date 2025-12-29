@@ -1,0 +1,39 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.home{
+    background-color: #f0f1ea;
+}
+
+.content{
+    margin: 180px;
+}
+
+.content h1{
+    font-size: 3.8em;
+    line-height: 1.2;
+    font-weight: 600;
+    color: #053634;
+    text-transform: capitalize;
+    font-family: sans-serif;
+}
+
+.triangle-shape{
+   width: 0;
+   height: 0;
+   position: absolute;
+   color: #ebb017;
+}
+
+.border{
+    bottom: 0;
+    left: 0;
+    border-right: 100px solid transparent;
+}
+
+.brand-iamges {
+    margin-right:30px ;
+}
