@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none !important;
+}
+
+.brand-images img{
+   padding: 6em;
+   margin: 0 auto;
+}
+
+.img {
+  width: 50% !important;
+}
+
+p{
+    color:  #053634 !important;
+}
+
+.tabs a:hover ,.tabs a:active{
+    color: #053634 !important;
+}
+
+@media (max-width:992px) {
+  .square {
+    border-radius: 0 !important;
+  }
+
+  .img {
+    width: auto !important;
+  }
+
+  .center-head{
+  width: 90%;
+}
+
+button{
+    margin: 20px !important;
+}
+}
